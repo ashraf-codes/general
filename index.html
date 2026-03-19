@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title></title>
+    <!-- * Boostrap file -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- * font awesome -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+    <!-- * media file -->
+    <link rel="stylesheet" href="./css/media.css" />
+    <!-- * style file -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body class="light">
+    <audio id="bgMusic" loop>
+      <source src="./assets/music/music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <div class="overlay" id="overlay">
+      <button onclick="startExperience()">ابدأي الحكاية ❤️</button>
+    </div>
+
+    <div class="progress-bar">
+      <div id="progress"></div>
+    </div>
+
+    <section class="section active">
+      <h1 id="typing"></h1>
+      <button onclick="nextSection()">التالي ⬇️</button>
+    </section>
+
+    <section class="section">
+      <div class="card">من يوم 2 مارس و انتي دخلتي حياتي ❤️</div>
+      <button onclick="nextSection()">كمّلي 💫</button>
+    </section>
+
+    <section class="section">
+      <div class="card">الفترة اللي فاتت كانت جميلة جدًا</div>
+      <button onclick="nextSection()">لسه في كلام 👀</button>
+    </section>
+
+    <section class="section">
+      <div class="card">و حابب أكون دايمًا جنبك 💛</div>
+      <button onclick="nextSection()">آخر حاجة ❤️</button>
+    </section>
+
+    <section class="section">
+      <div class="card big">كل سنة وانتي طيبة يا أسماء ❤️</div>
+    </section>
+
+    <button class="mode-btn" onclick="toggleMode()">🌙</button>
+
+    <div class="watermark" id="watermark">كل سنة وانتي طيبة يا لولو</div>
+    <div id="hearts-container"></div>
+
+    <script src="./js/script.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
